@@ -15,7 +15,7 @@ define('DB_CHARSET', 'utf8mb4');
 
 // Application constants
 define('APP_NAME', 'Imprest Ledger');
-define('CURRENCY_SYMBOL', '₦');
+define('APP_CURRENCY_SYMBOL', '₦');
 define('LOW_BALANCE_THRESHOLD', 20000.00);
 define('UPLOAD_DIR', __DIR__ . DIRECTORY_SEPARATOR . 'uploads');
 define('MAX_RECEIPT_BYTES', 5 * 1024 * 1024); // 5 MB
@@ -73,7 +73,7 @@ function format_naira(float|int|string $amount): string
 {
     $numeric = (float) $amount;
     $prefix = $numeric < 0 ? '-' : '';
-    return $prefix . CURRENCY_SYMBOL . number_format(abs($numeric), 2, '.', ',');
+    return $prefix . APP_CURRENCY_SYMBOL . number_format(abs($numeric), 2, '.', ',');
 }
 
 function valid_date(string $date): bool
