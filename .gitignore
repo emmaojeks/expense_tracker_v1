@@ -1,0 +1,15 @@
+# Receipt uploads (keep .htaccess and .gitkeep)
+uploads/*
+!uploads/.htaccess
+!uploads/.gitkeep
+
+# Local exports, tool caches, and environment files
+imprest-ledger-*.csv
+.impeccable/
+.env
+
+# OS / editor artifacts
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
