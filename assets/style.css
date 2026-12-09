@@ -383,6 +383,18 @@ body {
     border-bottom: 0;
 }
 
+.ledger-table tbody td.text-emerald-ink {
+    color: var(--emerald-brand);
+}
+
+.ledger-table tbody td.text-crimson-ink {
+    color: var(--crimson-ink);
+}
+
+.ledger-table tbody td.text-muted-ink {
+    color: var(--ink-muted);
+}
+
 .ledger-notes {
     max-width: 44ch;
 }
